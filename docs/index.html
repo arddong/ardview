@@ -44,7 +44,7 @@
 
   <div class="cta">
     <a class="btn primary" id="dl" href="#">무료로 받기</a>
-    <a class="btn" id="sponsor" href="#" hidden>후원하기</a>
+    <a class="btn" id="sponsor" href="#support">후원하기</a>
     <a class="btn" id="feedback" href="https://chal-na.notion.site/2550a4124c6843fcb1086c9edb7d75f3" target="_blank" rel="noopener">버그 신고 · 기능 요청</a>
   </div>
   <p class="meta">윈도우 10·11 64비트 · 관리자 권한 없이 설치 · 설치 파일 70MB</p>
@@ -86,17 +86,20 @@
     </ol>
   </section>
 
+  <section id="support">
+    <h2>후원하기</h2>
+    <p>ArdView 는 무료입니다. 쓰다가 도움이 되었다면 카카오페이로 응원해 주세요. 폰에서는 아래 버튼, PC 에서는 QR 을 폰 카메라로 찍으면 됩니다.</p>
+    <p><img src="kakaopay.png" alt="카카오페이 송금 QR" width="180" height="180" style="border-radius:8px"></p>
+    <p><a class="btn" href="https://qr.kakaopay.com/281006011000005561484989" target="_blank" rel="noopener">카카오페이로 후원</a></p>
+  </section>
+
   <footer>
-    <p>ArdView 는 무료입니다. 쓰다가 도움이 되었다면 후원으로 응원해 주세요.</p>
     <p>쓴 오픈소스 SkiaSharp (MIT) · Skia (BSD) · MetadataExtractor (Apache 2.0) · SharpCompress (MIT) · <a href="THIRD_PARTY_NOTICES.txt">라이선스 전문</a></p>
   </footer>
 </main>
 <script>
-  // Sponsors 승인되면 위 후원하기 버튼의 hidden 을 지운다
   const REPO = "arddong/ardview";
-  const SPONSOR = "https://github.com/sponsors/arddong";
   document.getElementById("dl").href = `https://github.com/${REPO}/releases/latest`;
-  document.getElementById("sponsor").href = SPONSOR;
 </script>
 </body>
 </html>
