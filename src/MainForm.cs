@@ -1,4 +1,4 @@
-// arddong ArdView 본 창 = 꿀뷰 단축키 배치·넘기기·두 쪽·슬라이드 쇼·책갈피·사진 폴더·변환·설정
+// arddong ArdView 본 창 = 단축키 배치·넘기기·두 쪽·슬라이드 쇼·책갈피·사진 폴더·변환·설정
 using System.Diagnostics;
 using System.Drawing.Printing;
 using System.Runtime.InteropServices;
@@ -106,7 +106,7 @@ class MainForm : Form
             if (e.Button == MouseButtons.XButton1) Go(-1);
             if (e.Button == MouseButtons.XButton2) Go(1);
         };
-        // 꿀뷰 = 두 번 누르기는 최대화·복원
+        // 두 번 누르기 = 최대화·복원
         _cv.MouseDoubleClick += (_, e) =>
         {
             if (e.Button != MouseButtons.Left) return;
@@ -228,7 +228,7 @@ class MainForm : Form
         return m;
     }
 
-    // ───────────── 아래 도구줄 (꿀뷰처럼 확대·축소·넘기기를 눈에 보이게) ─────────────
+    // ───────────── 아래 도구줄 (확대·축소·넘기기를 눈에 보이게) ─────────────
     void BuildToolbar()
     {
         ToolButton B(string glyph, string tip, Action act) { var b = new ToolButton(glyph, tip); b.Click += (_, _) => { act(); _cv.Focus(); }; return b; }
@@ -268,7 +268,7 @@ class MainForm : Form
 
     PointF Center() => new(_cv.ClientSize.Width / 2f, _cv.ClientSize.Height / 2f);
 
-    // ───────────── 키 (꿀뷰 배치) ─────────────
+    // ───────────── 키 ─────────────
     protected override bool ProcessCmdKey(ref Message msg, Keys k)
     {
         const Keys C = Keys.Control, S = Keys.Shift, A = Keys.Alt;
@@ -515,7 +515,7 @@ class MainForm : Form
         }
         if (ticket != _ticket) return;
 
-        // 두 쪽 보기 = 둘 다 세로 그림일 때만 나란히 (꿀뷰 「스마트 두 쪽」)
+        // 두 쪽 보기 = 둘 다 세로 그림일 때만 나란히 
         Picture? second = null;
         if (_double != Double.Off && pic.Portrait && i + 1 < _files.Count)
         {
@@ -923,7 +923,7 @@ class MainForm : Form
         var f1 = Folder("사진 폴더 1", _set.Folder1);
         var f2 = Folder("사진 폴더 2", _set.Folder2);
         CheckBox Check(string text, bool v) { var c = new CheckBox { Text = text, Left = 16, Top = y, Width = 480, Checked = v, ForeColor = Ui.Ink }; f.Controls.Add(c); y += 30; return c; }
-        var wheelZoom = Check("휠 = 확대·축소 (끄면 꿀뷰처럼 휠 = 다음·이전 그림)", _set.WheelZoom);
+        var wheelZoom = Check("휠 = 확대·축소 (끄면 휠 = 다음·이전 그림)", _set.WheelZoom);
         var wheel = Check("확대했을 때 휠로 위아래 이동 (끝에 닿으면 넘기기)", _set.WheelScroll);
         var stretch = Check("작은 그림을 창에 맞게 늘리기 (Z)", _set.Stretch);
         var confirm = Check("휴지통으로 보낼 때 묻기", _set.ConfirmDelete);
@@ -1187,7 +1187,7 @@ heic avif (윈도우 확장 설치 시) · RAW(dng cr2 cr3 nef arw raf orf rw2 p
 압축 파일 안: zip cbz rar cbr 7z cb7 tar";
 }
 
-// 변환 = 형식·품질·크기·저장 폴더, 지금 그림 또는 목록 전체 (꿀뷰 Ctrl+T)
+// 변환 = 형식·품질·크기·저장 폴더, 지금 그림 또는 목록 전체 (Ctrl+T)
 class ConvertForm : Form
 {
     readonly List<Src> _files;

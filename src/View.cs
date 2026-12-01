@@ -138,7 +138,7 @@ class Canvas : Control
         Invalidate();
     }
 
-    // 넘패드 = 끝·가운데로 (꿀뷰 7·8·9·4·5·6·1·2·3)
+    // 넘패드 = 끝·가운데로 (7·8·9·4·5·6·1·2·3)
     public void ScrollTo(float fx, float fy)
     {
         if (Pic == null) return;
@@ -217,7 +217,7 @@ class Canvas : Control
         g.DrawImage(src, Rectangle.Round(vis), s.X, s.Y, s.Width, s.Height, GraphicsUnit.Pixel, attr);
     }
 
-    // 확대했을 때 왼쪽 아래 작은 미리보기 + 지금 보는 자리 (꿀뷰 /)
+    // 확대했을 때 왼쪽 아래 작은 미리보기 + 지금 보는 자리 (/)
     void DrawNav(Graphics g)
     {
         var p = Pic!;
@@ -233,7 +233,7 @@ class Canvas : Control
         g.DrawRectangle(pen, view.X, view.Y, view.Width, view.Height);
     }
 
-    // 오른쪽 정보창 = 히스토그램 + 파일 정보 + EXIF (꿀뷰 Tab)
+    // 오른쪽 정보창 = 히스토그램 + 파일 정보 + EXIF (Tab)
     void DrawInfo(Graphics g)
     {
         float dpi = DeviceDpi / 96f;

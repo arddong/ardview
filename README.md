@@ -4,7 +4,14 @@
 
 다운로드: [Releases](https://github.com/arddong/ardview/releases/latest) · 소개 페이지: https://arddong.github.io/ardview/
 
-## 1. 할 수 있는 것
+## 1. 설치
+
+1. 설치 파일을 두 번 눌러 실행합니다. 관리자 권한은 필요 없습니다.
+2. 「PC를 보호했습니다」 창이 뜨면 「추가 정보」 → 「실행」 (코드 서명이 아직 없습니다).
+3. 기본 앱은 직접 고릅니다. 윈도우는 프로그램이 스스로 기본 앱이 되는 것을 막습니다.
+   그림 오른쪽 클릭 → 연결 프로그램 → 다른 앱 선택 → ArdView → 항상, 또는 설정 → 앱 → 기본 앱 → ArdView.
+
+## 2. 할 수 있는 것
 
 - **빠른 넘기기** = PageDown · PageUp 으로 바로 다음 · 이전 그림 · `]` `[` 로 다음·이전 폴더
 - **확대·축소** = 아래 도구줄 버튼 · `+` `-` · Ctrl+휠(커서 자리 기준) · 배율 눌러 고르기 · 확대하면 미리보기 창
@@ -15,7 +22,7 @@
 - **변환 (Ctrl+T)** = jpg · png · webp · bmp 로, 크기 줄여서, 한 장 또는 목록 전체
 - 돌리기 · 뒤집기 · 색 뒤집기 · 감마 (파일은 그대로) · 인쇄 · 바탕 화면으로 · 휴지통으로
 
-## 2. 여는 형식
+## 3. 여는 형식
 
 | 종류 | 형식 |
 |---|---|
@@ -25,7 +32,7 @@
 | RAW | dng · cr2 · cr3 · nef · arw · raf · orf · rw2 · pef 등 = 안에 든 미리보기 그림 |
 | 압축 파일 | zip · cbz · rar · cbr · 7z · cb7 · tar |
 
-## 3. 단축키
+## 4. 단축키
 
 프로그램 안에서 `F1` 을 누르면 전체 목록이 나옵니다. 오른쪽 클릭 메뉴에도 모두 있습니다.
 
@@ -44,7 +51,7 @@
 
 휠로 확대·축소하고 싶으면 `F5` 설정에서 「휠 = 확대·축소」를 켭니다.
 
-## 4. 빌드
+## 5. 빌드
 
 ```
 dotnet publish src -c Release -o publish
@@ -53,6 +60,6 @@ ISCC.exe ArdView.iss
 
 시험: `python test/make_samples.py` 후 `dotnet run --project test`
 
-## 5. 라이선스
+## 6. 라이선스
 
 MIT. 쓴 오픈소스는 [THIRD_PARTY_NOTICES](docs/THIRD_PARTY_NOTICES.txt) 참고.

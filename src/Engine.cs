@@ -237,7 +237,7 @@ public static class Engine
         return files;
     }
 
-    // 이웃 폴더·압축 파일 (꿀뷰 [ ])
+    // 이웃 폴더·압축 파일 ([ ])
     public static string? NeighborContainer(string container, int step)
     {
         var parent = Path.GetDirectoryName(container.TrimEnd('\\'));
@@ -444,7 +444,7 @@ public static class Engine
         return new Picture(new[] { bmp }, new[] { 0 }, name.Replace(" Decoder", "").ToUpperInvariant());
     }
 
-    // RAW 안의 JPEG 들 중 가장 큰 것 (꿀뷰도 미리보기로 보여 준다)
+    // RAW 안의 JPEG 들 중 가장 큰 것 (미리보기로 보여 준다)
     static unsafe Picture DecodeRaw(byte[] b)
     {
         int bestAt = -1; long bestArea = 0;
